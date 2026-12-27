@@ -12,7 +12,7 @@
     <a class="brand" href="#" aria-label="Study Room home"><span class="brand-mark">SR</span><span>STUDY ROOM</span></a>
     <div class="top-actions">
       <span id="schedule-status" class="status-pill">READY</span>
-      <button id="edit-toggle" class="button button-quiet" type="button">Edit lessons</button>
+      <button id="edit-toggle" class="button button-quiet" type="button">Sunday planner</button>
     </div>
   </header>
 
@@ -20,7 +20,7 @@
     <section class="intro">
       <p class="eyebrow">YOUR PRIVATE CLASSROOM</p>
       <h1>Show up. Press play. Keep learning.</h1>
-      <p class="muted">Weekdays · Starts at 08:00 · Lessons play in order</p>
+      <p class="muted">Weekly classroom · 5:00 AM daily · Sunday planning</p>
     </section>
 
     <section class="layout">
@@ -38,7 +38,7 @@
             <div id="player-placeholder" class="player-placeholder">
               <div class="play-symbol">▶</div>
               <strong>Your lesson will appear here</strong>
-              <span>Add YouTube links in Edit lessons.</span>
+              <span>Add YouTube links in Sunday planner.</span>
             </div>
           </div>
           <div class="player-meta">
@@ -48,7 +48,7 @@
             </div>
             <div class="player-actions">
               <button id="start-button" class="button button-primary" type="button">Start classroom</button>
-              <button id="next-button" class="button button-secondary" type="button">Next lesson</button>
+              <button id="next-button" class="button button-secondary" type="button">Retry lesson</button>
             </div>
           </div>
           <p id="player-note" class="fine-print">Playback note: browsers may require one click to start video with sound. YouTube may still expose controls in some situations; this page hides the normal player controls but cannot make pausing impossible.</p>
@@ -57,22 +57,21 @@
         <section id="editor" class="editor-card hidden">
           <div class="card-heading">
             <div>
-              <p class="eyebrow">CLASSROOM SETTINGS</p>
-              <h2>Edit your lessons</h2>
+              <p class="eyebrow">SUNDAY PLANNING</p>
+              <h2>Prepare next week</h2>
             </div>
             <button id="close-editor" class="button button-quiet" type="button">Close</button>
           </div>
-          <p class="muted">Add one YouTube video per line. Paste a video URL or its 11-character video ID. Changes are saved in this browser on this Mac.</p>
-          <label for="auto-list">Automotive Electronics</label>
+          <p class="muted">Enter one video per line in your preferred order. Optionally add a title after a | character. Save on Sunday for the coming Monday.</p>
+          <label for="auto-list">Continuous weekly playlist</label>
           <textarea id="auto-list" rows="5" spellcheck="false" placeholder="https://www.youtube.com/watch?v=VIDEO_ID"></textarea>
-          <label for="history-list">Vietnam War History</label>
-          <textarea id="history-list" rows="5" spellcheck="false" placeholder="https://youtu.be/VIDEO_ID"></textarea>
+          
           <div class="editor-actions">
-            <button id="save-button" class="button button-primary" type="button">Save lesson list</button>
-            <button id="reset-button" class="button button-quiet" type="button">Restore sample-free list</button>
+            <button id="save-button" class="button button-primary" type="button">Finalize next week</button>
+            <button id="reset-button" class="button button-quiet" type="button">Clear draft</button>
           </div>
           <p id="save-message" class="fine-print" role="status"></p>
-          <div class="notice"><strong>Privacy and access:</strong> this is a prototype, not a secure lockdown. Anyone who can use this browser profile can edit its lesson list or clear its saved data. Use macOS Screen Time and a separate standard Mac account for broader restrictions.</div>
+          <div class="notice"><strong>Privacy and access:</strong> Sunday editing is a convenience restriction, not a secure lockdown. Data is stored in this browser. Use macOS Screen Time and a separate standard Mac account for broader restrictions.</div>
         </section>
       </section>
 
@@ -81,17 +80,17 @@
           <p class="eyebrow">TODAY'S CLASS</p>
           <div class="clock" id="clock">--:--</div>
           <div class="muted small">Local Mac time</div>
-          <div class="schedule-line"><span>Weekday start</span><strong>08:00</strong></div>
+          <div class="schedule-line"><span>Daily start</span><strong>05:00</strong></div>
           <div class="schedule-line"><span>Lesson length</span><strong>Full video</strong></div>
           <div class="schedule-line"><span>Playback order</span><strong>Automatic</strong></div>
-          <p id="schedule-message" class="fine-print">Press Start classroom to begin. The classroom is available any time; the 08:00 weekday time is a reminder, not a hard lock.</p>
+          <p id="schedule-message" class="fine-print">Class opens at 5 AM local time. Sunday is planning day.</p>
         </section>
         <section class="side-card">
           <div class="list-heading">
-            <div><p class="eyebrow">YOUR CURRICULUM</p><h3>Lesson queue</h3></div>
+            <div><p class="eyebrow">THIS WEEK</p><h3>Weekly playlist</h3></div>
             <span id="total-count" class="counter">0 VIDEOS</span>
           </div>
-          <div id="queue" class="queue">
+          <p id="week-label" class="muted small"></p><progress id="progress" value="0" max="1" style="width:100%"></progress><p id="progress-label" class="muted small"></p><div id="queue" class="queue">
             <p class="muted small">Your saved videos will appear here.</p>
           </div>
         </section>
