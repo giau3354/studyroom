@@ -3,3 +3,5 @@
 .navigation{margin:0 0 24px}.navigation .actions{margin:10px 0}.navigation input[type=range]{width:100%;accent-color:#b8d1ff}.lesson{display:block;width:100%;text-align:left;background:transparent;color:inherit;padding:6px}.lesson:hover{background:#263343}button:focus-visible,input:focus-visible{outline:2px solid #b8d1ff;outline-offset:3px}
 
 nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}nav button[aria-pressed=false]{background:#263343;color:#edf2fa}
+
+.theater{margin-bottom:24px}
